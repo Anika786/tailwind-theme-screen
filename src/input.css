@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer components {
+  .container-box {
+    padding: 12px;
+  }
+
+  @media (min-width: theme(screens.md)) {
+    .container-box {
+      padding: 130px;
+    }
+  }
+}
